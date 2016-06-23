@@ -1,4 +1,4 @@
-                                           #  Idea Proposal & Research
+                                           Idea Proposal & Research
 
 
 
