@@ -1,4 +1,4 @@
-                                                # **Idea Proposal & Research**
+                                                Idea Proposal & Research
 
 
 1.	What is/are the problem/s you want to solve? Please provide background based on research. 
@@ -21,13 +21,13 @@
 
      The most popular Trip Planning and Organizing Apps in Google Play Store are
 
-1.	Goosit (https://www.youtube.com/watch?v=d9VRrWmLwxU)
-2.	myTrip (https://www.youtube.com/watch?v=PZN3lND5ozU)
-3.	Tripomatic
-4.	TripIt (https://www.youtube.com/watch?v=9S9PSyxzu9A)
-5.	RoadTripers
+     1.	Goosit (https://www.youtube.com/watch?v=d9VRrWmLwxU)
+     2.	myTrip (https://www.youtube.com/watch?v=PZN3lND5ozU)
+     3.	Tripomatic
+     4.	TripIt (https://www.youtube.com/watch?v=9S9PSyxzu9A)
+     5.	RoadTripers
 
-                  Our research showed that neither of the apps listed above offers a buying option.
+     Our research showed that neither of the apps listed above offers a buying option.
 
 
 5.	What technologies, APIs etc will you be using to develop this solution? Provide links and explanations.
