@@ -1,4 +1,4 @@
-                                                 ### Idea Proposal & Research
+                                                # **Idea Proposal & Research**
 
 
 1.	What is/are the problem/s you want to solve? Please provide background based on research. 
