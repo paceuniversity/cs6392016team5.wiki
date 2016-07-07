@@ -1,2 +1,2 @@
-*[What is/are the problem/s you want to solve?](https://github.com/paceuniversity/cs6392016team5/wiki)
+*[What is/are the problem/s you want to solve?](https://github.com/paceuniversity/cs6392016team5/wiki/Problems-to-solve)
 
