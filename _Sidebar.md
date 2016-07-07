@@ -3,3 +3,5 @@
 * [Our Users](https://github.com/paceuniversity/cs6392016team5/wiki/The-Users)
 
 * [Our Solution](https://github.com/paceuniversity/cs6392016team5/wiki/Our-Solution)
+
+* [Technologies Used](https://github.com/paceuniversity/cs6392016team5/wiki/Technologies-Used)
