@@ -1,6 +1,6 @@
-<div>
-[Home]()
-</div>
+
+[Home](https://github.com/paceuniversity/cs6392016team5/wiki)[Problems To Be Solved]()
+
 <div>                            
 <h2 align="center">Idea Proposal & Research</h2>
 </div>
