@@ -1,5 +1,5 @@
 
-[Home](https://github.com/paceuniversity/cs6392016team5/wiki)[Problems To Be Solved]()
+[Home](https://github.com/paceuniversity/cs6392016team5/wiki)[Problems To Be Solved](https://github.com/paceuniversity/cs6392016team5/wiki/Problems-to-solve)
 
 <div>                            
 <h2 align="center">Idea Proposal & Research</h2>
