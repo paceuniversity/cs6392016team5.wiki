@@ -1,9 +1,11 @@
-* [Problems To Be Solved](https://github.com/paceuniversity/cs6392016team5/wiki/Problems-to-solve)
+* [[Home|https://github.com/paceuniversity/cs6392016team5/wiki]]
 
-* [Our Users](https://github.com/paceuniversity/cs6392016team5/wiki/Our-Users)
+* [[Problems To Be Solved|https://github.com/paceuniversity/cs6392016team5/wiki/Problems-to-solve]]
 
-* [Our Solution](https://github.com/paceuniversity/cs6392016team5/wiki/Our-Solution)
+* [[Our Users|https://github.com/paceuniversity/cs6392016team5/wiki/Our-Users]]
 
-* [Technologies Used](https://github.com/paceuniversity/cs6392016team5/wiki/Technologies-Used)
+* [[Our Solution|https://github.com/paceuniversity/cs6392016team5/wiki/Our-Solution]]
 
-* [Unique Solutions](https://github.com/paceuniversity/cs6392016team5/wiki/Product-Uniqueness)
+* [[Technologies Used|https://github.com/paceuniversity/cs6392016team5/wiki/Technologies-Used]]
+
+* [Unique Solutions|https://github.com/paceuniversity/cs6392016team5/wiki/Product-Uniqueness]]
