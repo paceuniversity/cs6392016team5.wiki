@@ -1,3 +1,5 @@
+|[Home](https://github.com/paceuniversity/cs6392016team5/wiki)|[Our Users](https://github.com/paceuniversity/cs6392016team5/wiki/The-Users)|[Our Solution](https://github.com/paceuniversity/cs6392016team5/wiki/Our-Solution)|[Technologies Used](https://github.com/paceuniversity/cs6392016team5/wiki/Technologies-Used)|[Unique Solutions](https://github.com/paceuniversity/cs6392016team5/wiki/Product-Uniqueness)|
+|------|-----------|--------------|-------------------|------------------|
 The idea is not unique since there is a bunch of websites that offer travelers to create their own custom itineraries. However, we haven’t found any Android app that allows users building and buying their own multi-city trips. Most of them are designed to allow travelers to easily keep track of everything that’s going on during their trips.
 
 The most popular Trip Planning and Organizing Apps in Google Play Store are
