@@ -1,5 +1,3 @@
-<h1 align="center">TRIP GURU</h1>
-
 |[Home](https://github.com/paceuniversity/cs6392016team5/wiki)|[Our Users](https://github.com/paceuniversity/cs6392016team5/wiki/The-Users)|[Our Solution](https://github.com/paceuniversity/cs6392016team5/wiki/Our-Solution)|[Technologies Used](https://github.com/paceuniversity/cs6392016team5/wiki/Technologies-Used)|[Unique Solutions](https://github.com/paceuniversity/cs6392016team5/wiki/Product-Uniqueness)|
 |------|-----------|--------------|-------------------|------------------|
 ![Family Travel](https://raw.githubusercontent.com/ba8768/CS6392016/master/Travels.jpg)
