@@ -1,14 +1,15 @@
 
-[Home](https://github.com/paceuniversity/cs6392016team5/wiki)[Problems To Be Solved](https://github.com/paceuniversity/cs6392016team5/wiki/Problems-to-solve)
+<h1 align="center">TRIP GURU</h1>
+
 
 <div>                            
 <h2 align="center">Idea Proposal & Research</h2>
 </div>
-1.	What is/are the problem/s you want to solve? Please provide background based on research. 
+1. What is/are the problem/s you want to solve? Please provide background based on research. 
 
      The most difficult part about traveling is planning a trip especially when it’s a long trip across multiple cities.  Booking flights, hotels, and tours can take a long time.  For busy people, it’s almost impossible to keep an eye on all the different offers and deals available online. We’ve decided to build an app that will help travelers to build their own adventures. Our app will offer a simple interface for multi-city trip planning with real-time itinerary customization.  Travelers will be able to coordinate different destinations, accommodations and transportation by themselves.  Our app will organize a travel plan in one place.  Travelers will be able to access their trip itineraries whenever they need it.  
 
-2.	Who are the users you are targeting? Please use a Persona to describe your users and draw a picture of your target user. 
+2. Who are the users you are targeting? Please use a Persona to describe your users and draw a picture of your target user. 
     
       Our travel-planning app is for people who love exploring the world but don’t wish to spend an enormous amount of money on traveling.  Take the Smith family from NJ as an example, Andrew, Kate, and their four kids are planning a trip to Peru in August.  They want to visit Lima, Cuzco, Nazca, Arequipa, Iquitos and Puno.  Andrew and Kate are both working professionals who spend all their spare time with kids.  They don’t have enough time for trip planning, but they want to have a fantastic trip for a reasonable money.  We think that our app can be a trip planning solution for the Smith family.
 
