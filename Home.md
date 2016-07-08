@@ -1,6 +1,13 @@
 
 <h1 align="center">TRIP GURU</h1>
-![Solution](https://github.com/paceuniversity/cs6392016team5/blob/master/Images/pano_travel.png)
+
+`
+<div style="width:100%">
+<img src="https://github.com/paceuniversity/cs6392016team5/blob/master/Images/pano_proj_trav.jpeg" style="float:right; width:100%; margin-left:auto; margin-right:auto;"/>
+</div>
+`
+
+
 
 |[[Home  |https://github.com/paceuniversity/cs6392016team5/wiki]]|[[Problems To Be Solved |https://github.com/paceuniversity/cs6392016team5/wiki/Problems-to-solve]]|[[Our Users  |https://github.com/paceuniversity/cs6392016team5/wiki/Our-Users]]|[[Our Solution  |https://github.com/paceuniversity/cs6392016team5/wiki/Our-Solution]]|[[Technologies Used  |https://github.com/paceuniversity/cs6392016team5/wiki/Technologies-Used]]|[[Unique Solutions  |https://github.com/paceuniversity/cs6392016team5/wiki/Product-Uniqueness]]|
 |:-------------------:|:-------------------:|:-------------------:|:-------------------:|:-------------------:|:-------------------:|
