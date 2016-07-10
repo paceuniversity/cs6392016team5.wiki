@@ -4,6 +4,8 @@
 |:-------------------:|:-------------------:|:-------------------:|:-------------------:|:-------------------:|:-------------------:|
 
 `
+
+Video: [Youtube Trip Guru Video](https://youtu.be/BPqHSLfjPSs)
 <div style="width:100%; align:center;">
 <img src="https://github.com/paceuniversity/cs6392016team5/blob/master/Images/pano_proj_trav.jpeg" style="width:100%;"/>
 </div>
