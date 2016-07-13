@@ -5,7 +5,7 @@
 
 `
 
-Idea proposal & Research: [Trip Guru Proposal](https://github.com/olga0503/CS6392016/blob/master/Project%20Proposal.docx)
+Idea proposal & Research: [Trip Guru Proposal](https://github.com/olga0503/CS6392016/blob/master/Project%20Proposal.docx)<br/>
 Pen-and-paper design: [Pen-and-paper design](https://github.com/paceuniversity/cs6392016team5/blob/master/Pen_and_paper_design.pdf)
 1st Prototype – 
 2nd Prototype – 
