@@ -6,7 +6,7 @@
 `
 
 Idea proposal & Research: [Trip Guru Proposal](https://github.com/olga0503/CS6392016/blob/master/Project%20Proposal.docx)<br/>
-Pen-and-paper design: [Pen-and-paper design]<br/>(https://github.com/paceuniversity/cs6392016team5/blob/master/Pen_and_paper_design.pdf)<br/>
+Pen-and-paper design: [Pen-and-paper design](https://github.com/paceuniversity/cs6392016team5/blob/master/Pen_and_paper_design.pdf)<br/>
 1st Prototype – [1st Prototype](https://github.com/paceuniversity/cs6392016team5/blob/master/FirstPrototype.apk)<br/>
 1st Prototype YouTube video - [1st Prototype YouTube video](https://www.youtube.com/watch?v=ay5kvRqdwrQ)</br>
 2nd Prototype – [2nd Prototype] (https://github.com/paceuniversity/cs6392016team5/blob/master/SecondPrototype.apk)<br/>
