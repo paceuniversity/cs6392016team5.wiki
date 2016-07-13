@@ -6,12 +6,13 @@
 `
 
 Idea proposal & Research: [Trip Guru Proposal](https://github.com/olga0503/CS6392016/blob/master/Project%20Proposal.docx)<br/>
-Pen-and-paper design: [Pen-and-paper design](https://github.com/paceuniversity/cs6392016team5/blob/master/Pen_and_paper_design.pdf)
-1st Prototype – 
-2nd Prototype – 
-Final Prototype –  
-
-Video: [Youtube Trip Guru Video](https://youtu.be/BPqHSLfjPSs)
+Pen-and-paper design: [Pen-and-paper design]<br/>(https://github.com/paceuniversity/cs6392016team5/blob/master/Pen_and_paper_design.pdf)<br/>
+1st Prototype – [1st Prototype](https://github.com/paceuniversity/cs6392016team5/blob/master/FirstPrototype.apk)<br/>
+1st Prototype YouTube video - [1st Prototype YouTube video] (https://www.youtube.com/watch?v=ay5kvRqdwrQ)</br>
+2nd Prototype – [2nd Prototype] (https://github.com/paceuniversity/cs6392016team5/blob/master/SecondPrototype.apk)<br/>
+2nd Prototype YouTube Video - [2st Prototype YouTube video] (https://www.youtube.com/watch?v=4_JXNlNK3hw)</br>
+Final Prototype (minSdkVersion 21, targetSdkVersion 23) – [Final apk] (https://github.com/paceuniversity/cs6392016team5/blob/master/Trip_Guru_Final.apk)<br/> 
+Final Prototype Video: [Youtube Trip Guru Video](https://youtu.be/BPqHSLfjPSs)
 
 <div style="width:100%; align:center;">
 <img src="https://github.com/paceuniversity/cs6392016team5/blob/master/Images/pano_proj_trav.jpeg" style="width:100%;"/>
